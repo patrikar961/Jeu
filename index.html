@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0a0a0f">
+<title>L'ACCESSIBLE 69 — Sneakers & Streetwear</title>
+<meta name="description" content="Sneakers et streetwear à Lyon. Livraison à Lyon et alentours, envoi en France et en Europe.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="L'ACCESSIBLE 69 — Sneakers & Streetwear">
+<meta property="og:description" content="Boutique de démonstration : catalogue, commande, suivi et gestion.">
+<meta property="og:image" content="https://patrikar961.github.io/demoLaccessible69/photos/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" id="favicon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0f'/%3E%3Ctext x='32' y='45' font-family='Impact,sans-serif' font-size='36' text-anchor='middle' fill='%23d4f24a'%3E69%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style-vues.css">
+</head>
+<body>
+<a class="evite" href="#contenu" id="evite">Aller au contenu</a>
+
+<!-- ============ BANDEAU DEMO ============ -->
+<div class="demo-bar" role="note">
+  <span class="demo-bar__pill"><i></i>Démo</span>
+  <span class="demo-bar__txt">Démonstration : commandez, puis ouvrez la gestion. Aucun paiement réel.</span>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a class="header__brand" href="#/">
+    <span class="header__logo">L'ACCESSIBLE<b>69</b></span>
+    <span class="header__tag">Lyon & alentours</span>
+  </a>
+  <nav class="header__nav" aria-label="Navigation principale">
+    <a href="#/" data-nav="/">Accueil</a>
+    <a href="#catalogue">Catalogue</a>
+    <a href="#drops">Arrivages</a>
+    <a href="#/suivi" data-nav="/suivi">Suivi</a>
+    <a href="#/gestion" data-nav="/gestion">Gestion</a>
+  </nav>
+  <div class="header__tools">
+    <button class="ico-btn" id="btnSearch" type="button" aria-label="Rechercher">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+    </button>
+    <button class="ico-btn" id="btnPanier" type="button" aria-label="Panier">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.3 12H6.3z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="ico-btn__count" id="panierCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu" tabindex="-1">
+
+<!-- ==================================================
+     VUE : BOUTIQUE
+     ================================================== -->
+<section class="vue actif" data-vue="/">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <span class="eyebrow">Sneakers & streetwear — Lyon</span>
+      <h1 class="hero__title">
+        <span class="line">LA SNEAKER</span>
+        <span class="line line--accent">SANS DÉTOUR.</span>
+      </h1>
+      <p class="hero__lead">
+        Running et streetwear, livrés à Lyon et envoyés en Europe.
+        Pointures disponibles affichées, épuisés signalés, aucune paire fantôme.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--accent" href="#catalogue">Voir le catalogue</a>
+        <a class="btn btn--ghost" href="#drops">Prochains arrivages</a>
+      </div>
+      <ul class="hero__proof">
+        <li><b>48 h</b><span>Livraison Lyon</span></li>
+        <li><b>14 j</b><span>Pour changer d'avis</span></li>
+        <li><b>100 %</b><span>Contrôlé avant envoi</span></li>
+      </ul>
+    </div>
+    <div class="hero__media">
+      <figure class="hero__main">
+        <img src="photos/asics-1.jpg" alt="ASICS Gel-Evate 3 turquoise et violette" fetchpriority="high" width="898" height="913">
+      </figure>
+      <figure class="hero__side hero__side--a">
+        <img src="photos/salomon-1.jpg" alt="Salomon XT-6 grise et marine" width="986" height="1000">
+      </figure>
+      <figure class="hero__side hero__side--b">
+        <img src="photos/under-vert.jpg" alt="Ensemble training Under Armour vert" width="779" height="1000">
+      </figure>
+      <span class="hero__badge" id="heroBadge">6 modèles<br>en stock</span>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Salomon</span><i>—</i><span>On</span><i>—</i><span>Saucony</span><i>—</i><span>ASICS</span><i>—</i><span>Under Armour</span><i>—</i>
+      <span>Salomon</span><i>—</i><span>On</span><i>—</i><span>Saucony</span><i>—</i><span>ASICS</span><i>—</i><span>Under Armour</span><i>—</i>
+      <span>Salomon</span><i>—</i><span>On</span><i>—</i><span>Saucony</span><i>—</i><span>ASICS</span><i>—</i><span>Under Armour</span><i>—</i>
+      <span>Salomon</span><i>—</i><span>On</span><i>—</i><span>Saucony</span><i>—</i><span>ASICS</span><i>—</i><span>Under Armour</span><i>—</i>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOGUE -->
+<section class="section" id="catalogue">
+  <div class="section__head">
+    <div>
+      <span class="eyebrow">Le catalogue</span>
+      <h2 class="section__title">Nos produits</h2>
+    </div>
+    <span class="section__count" id="prodCount">0 référence</span>
+  </div>
+
+  <div class="filters">
+    <div class="filters__row" id="filtersRayon" role="group" aria-label="Filtrer par rayon"></div>
+    <div class="filters__row filters__row--right">
+      <label class="filters__label" for="fMarque">Marque</label>
+      <select class="filters__select" id="fMarque"></select>
+      <label class="filters__label" for="fTaille">Taille</label>
+      <select class="filters__select" id="fTaille"></select>
+      <label class="filters__label" for="tri">Trier</label>
+      <select class="filters__select" id="tri">
+        <option value="reco">Recommandés</option>
+        <option value="nouveau">Nouveautés</option>
+        <option value="prix-asc">Prix croissant</option>
+        <option value="prix-desc">Prix décroissant</option>
+        <option value="nom">Nom A–Z</option>
+      </select>
+      <button class="lien-sourd" type="button" id="fEffacer" hidden>Effacer les filtres</button>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="grid__empty" id="gridEmpty" hidden>Aucun article ne correspond à ces filtres. Essayez une autre taille ou effacez les filtres.</p>
+</section>
+
+<!-- DROPS -->
+<section class="section section--split" id="drops">
+  <div class="drops__copy">
+    <span class="eyebrow">Calendrier</span>
+    <h2 class="section__title">Prochains arrivages</h2>
+    <p class="lead">Les arrivages sont annoncés à l'avance. Demandez à être prévenu : vous ne payez rien.</p>
+    <a class="btn btn--accent" href="#catalogue">Voir ce qui est disponible</a>
+  </div>
+  <ol class="drops__list" id="dropsList"></ol>
+</section>
+
+<!-- JOURNAL -->
+<section class="section section--split section--rev" id="journal">
+  <figure class="editorial__media">
+    <img src="photos/asics-2.jpg" alt="ASICS Gel-Cumulus 16 rose tenue en main" loading="lazy" width="825" height="1000">
+  </figure>
+  <div class="editorial__copy">
+    <span class="eyebrow">Le mot de la maison</span>
+    <h2 class="section__title">Sélectionner peu, sélectionner juste.</h2>
+    <p class="lead">
+      On ne référence pas tout. Chaque article est choisi un par un, vérifié à sa
+      réception, puis contrôlé à nouveau avant de partir chez vous.
+    </p>
+    <ul class="checklist">
+      <li>Paire, boîte et étiquettes vérifiées avant envoi</li>
+      <li>Conseil de taille affiché sur chaque fiche</li>
+      <li>14 jours pour changer d'avis</li>
+    </ul>
+    <a class="btn btn--ghost" href="#/infos/authenticite">Notre contrôle d'authenticité</a>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="section" id="avis">
+  <div class="section__head">
+    <div>
+      <span class="eyebrow">Ils ont commandé</span>
+      <h2 class="section__title">Avis clients</h2>
+    </div>
+    <span class="section__count">Avis d'exemple (démo)</span>
+  </div>
+  <ul class="reviews" id="reviews"></ul>
+</section>
+
+</section><!-- /vue boutique -->
+
+<!-- ==================================================
+     VUE : SUIVI
+     ================================================== -->
+<section class="vue" data-vue="/suivi">
+  <div class="section">
+    <div class="section__head">
+      <div>
+        <span class="eyebrow">Votre commande</span>
+        <h2 class="section__title">Suivi</h2>
+      </div>
+    </div>
+
+    <div class="suivi__bloc">
+      <p class="suivi__intro">
+        Entrez la référence reçue à la commande pour voir où en est votre colis.
+      </p>
+      <form class="suivi__form" id="formSuivi" novalidate>
+        <input id="suiviRef" type="text" placeholder="#MB-4821" autocomplete="off" autocapitalize="characters" aria-label="Référence de commande">
+        <button type="submit">Rechercher</button>
+      </form>
+
+      <div class="suivi__mes" id="suiviMes" hidden>
+        <span class="suivi__sous-titre">Mes commandes</span>
+        <div class="suivi__puces" id="suiviPuces"></div>
+      </div>
+    </div>
+
+    <div id="suiviResultat" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ==================================================
+     VUE : FORMULAIRE DE COMMANDE
+     ================================================== -->
+<section class="vue" data-vue="/commande">
+  <div class="section">
+    <button class="retour" type="button" id="retourPanier">← Retour au panier</button>
+    <div class="section__head">
+      <div>
+        <span class="eyebrow">Dernière étape</span>
+        <h2 class="section__title">Commande</h2>
+      </div>
+    </div>
+
+    <div class="commande__grid">
+      <form class="form" id="formCommande" novalidate>
+
+        <h3 class="form__titre">Vos coordonnées</h3>
+        <p class="form__aide form__aide--haut">Tous les champs sont obligatoires, sauf mention contraire.</p>
+        <div class="form__row">
+          <label for="cNom">Nom</label>
+          <input id="cNom" name="nom" type="text" required autocomplete="name">
+        </div>
+        <div class="form__row">
+          <label for="cTel">Téléphone</label>
+          <input id="cTel" name="tel" type="tel" required autocomplete="tel">
+        </div>
+        <div class="form__row">
+          <label for="cMail">E-mail</label>
+          <input id="cMail" name="email" type="email" required autocomplete="email" inputmode="email">
+        </div>
+        <div class="form__row form__row--adresse">
+          <label for="cAdr">Numéro et nom de rue</label>
+          <input id="cAdr" name="adresse" type="text" required autocomplete="address-line1">
+        </div>
+        <div class="form__row form__row--2">
+          <div><label for="cCp">Code postal</label>
+            <input id="cCp" name="cp" type="text" required inputmode="numeric" maxlength="5" autocomplete="postal-code"></div>
+          <div><label for="cVille">Ville</label>
+            <input id="cVille" name="ville" type="text" required autocomplete="address-level2"></div>
+        </div>
+
+        <h3 class="form__titre">Comment recevoir votre commande</h3>
+        <div class="choix" id="choixAcheminement" role="group" aria-label="Mode de réception">
+          <button class="choix__option actif" type="button" data-acheminement="livraison" aria-pressed="true">
+            <span class="choix__ico" aria-hidden="true">🚚</span>
+            <span class="choix__txt"><b>Livraison</b><small id="noteLivraison">Lyon et alentours (69), sous 48 h.</small></span>
+          </button>
+          <button class="choix__option" type="button" data-acheminement="envoi" aria-pressed="false">
+            <span class="choix__ico" aria-hidden="true">✈️</span>
+            <span class="choix__txt"><b>Envoi de colis</b><small>France et Europe. Paiement en ligne.</small></span>
+          </button>
+        </div>
+
+        <div id="blocZone" hidden>
+          <h3 class="form__titre">Destination</h3>
+          <div class="choix" id="choixZone" role="group" aria-label="Zone d'envoi"></div>
+          <div class="form__row form__row--pays" id="blocPays" hidden>
+            <label for="cPays">Pays</label>
+            <select id="cPays" name="pays" autocomplete="country-name"></select>
+          </div>
+          <p class="choix__note" id="noteZone" hidden></p>
+        </div>
+
+        <h3 class="form__titre">Comment payer</h3>
+        <div class="choix" id="choixPaiement" role="group" aria-label="Mode de paiement"></div>
+        <p class="choix__note" id="paiementNote" hidden></p>
+
+        <div class="form__row">
+          <label for="cTelegram">Telegram <span class="form__facultatif">facultatif</span></label>
+          <input id="cTelegram" name="telegram" type="text" autocomplete="off" placeholder="@votre_pseudo">
+        </div>
+        <p class="form__aide">
+          Laissez votre pseudo Telegram pour recevoir la photo du colis au départ
+          et le suivi à chaque étape.
+        </p>
+
+        <label class="case">
+          <input type="checkbox" id="cCgv" name="cgv">
+          <span>J'accepte les <a href="#/infos/cgv">conditions générales de vente</a> et j'ai pris connaissance de mon <a href="#/infos/retours">droit de rétractation de 14 jours</a>.</span>
+        </label>
+        <p class="form__note" id="formErreur" role="alert" hidden></p>
+        <button class="btn btn--accent btn--large btn--block" type="submit">Commander avec obligation de paiement</button>
+        <p class="form__aide">Démonstration : aucune carte n'est demandée, aucun débit n'a lieu.</p>
+      </form>
+
+      <aside class="recap" id="recapCommande"></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================
+     VUE : AVIS
+     ================================================== -->
+<section class="vue" data-vue="/avis">
+  <div class="section">
+    <div class="section__head">
+      <div>
+        <span class="eyebrow">Votre retour</span>
+        <h2 class="section__title">Laisser un avis</h2>
+      </div>
+    </div>
+    <div class="commande__grid">
+      <form class="form" id="formAvis" novalidate>
+        <div class="form__row">
+          <label for="aNom">Votre nom</label>
+          <input id="aNom" name="nom" type="text" required autocomplete="name">
+        </div>
+        <div class="form__row">
+          <span class="form__label">Votre note</span>
+          <div class="etoiles" id="etoiles" role="group" aria-label="Note">
+            <button type="button" data-note="1" aria-pressed="false" aria-label="1 sur 5">★</button>
+            <button type="button" data-note="2" aria-pressed="false" aria-label="2 sur 5">★</button>
+            <button type="button" data-note="3" aria-pressed="false" aria-label="3 sur 5">★</button>
+            <button type="button" data-note="4" aria-pressed="false" aria-label="4 sur 5">★</button>
+            <button type="button" data-note="5" aria-pressed="false" aria-label="5 sur 5">★</button>
+          </div>
+        </div>
+        <div class="form__row">
+          <label for="aTexte">Votre commentaire</label>
+          <textarea id="aTexte" name="texte" rows="5" required></textarea>
+        </div>
+        <p class="form__note" id="avisErreur" role="alert" hidden></p>
+        <button class="btn btn--accent btn--block" type="submit">Envoyer mon avis</button>
+      </form>
+      <aside class="recap">
+        <h3 class="recap__titre">Avis publiés (exemples)</h3>
+        <ul class="avis" id="avisPublies"></ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ==================================================
+     VUE : GESTION
+     ================================================== -->
+<section class="vue" data-vue="/gestion">
+
+  <!-- verrou -->
+  <div class="verrou" id="verrou">
+    <div class="verrou__carte">
+      <span class="verrou__ico" aria-hidden="true">🔒</span>
+      <h2 class="verrou__titre">Espace de gestion</h2>
+      <p class="verrou__txt">
+        Cet espace est réservé à la boutique. Mot de passe de démonstration :
+        <b>demo</b>.
+      </p>
+      <form class="form" id="formVerrou" novalidate>
+        <div class="form__row">
+          <label for="mdp">Mot de passe</label>
+          <input id="mdp" type="password" required autocomplete="current-password">
+        </div>
+        <p class="form__note" id="verrouErreur" role="alert" hidden></p>
+        <button class="btn btn--accent btn--block" type="submit">Déverrouiller</button>
+      </form>
+      <a class="btn btn--ghost btn--block" href="#/">Retour à la boutique</a>
+    </div>
+  </div>
+
+  <!-- administration -->
+  <div class="admin" id="administration" hidden>
+    <header class="admin__entete">
+      <a class="admin__retour" href="#/" aria-label="Retour à la boutique">←</a>
+      <div>
+        <span class="admin__surtitre">L'ACCESSIBLE 69</span>
+        <h1 class="admin__titre">Administration</h1>
+      </div>
+      <button class="btn btn--ghost btn--sm" type="button" id="btnQuitter">Quitter</button>
+    </header>
+
+    <nav class="admin__onglets" id="adminOnglets" aria-label="Rubriques de gestion"></nav>
+    <div id="adminPanneau"></div>
+  </div>
+
+</section>
+
+<!-- ==================================================
+     VUE : INFORMATIONS LÉGALES ET RÉTRACTATION
+     ================================================== -->
+<section class="vue" data-vue="/infos">
+  <div class="section section--texte">
+    <div class="section__head">
+      <div>
+        <span class="eyebrow">En toute transparence</span>
+        <h2 class="section__title">Informations</h2>
+      </div>
+    </div>
+    <div id="infosContenu"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="infos">
+  <div class="footer__grid">
+    <div class="footer__bloc">
+      <span class="header__logo">L'ACCESSIBLE<b>69</b></span>
+      <p class="footer__txt">Sneakers & streetwear. Lyon et ses alentours, envoi en Europe.</p>
+      <a class="btn btn--accent btn--sm" href="#/gestion">Espace de gestion</a>
+    </div>
+    <div class="footer__bloc">
+      <h3>Livraison</h3>
+      <p class="footer__txt" id="footerLivraison">Frais 10 €, offerts dès 100 €. Commande minimum 50 €. Délai 48 à 72 h.</p>
+      <ul class="footer__liens"><li><a href="#/suivi">Suivre ma commande</a></li><li><a href="#/infos/livraison">Tarifs d'envoi</a></li></ul>
+    </div>
+    <div class="footer__bloc">
+      <h3>Retours</h3>
+      <ul class="footer__liens">
+        <li><a href="#/infos/retours">Retours et rétractation</a></li>
+        <li><a href="#/infos/renoncer"><b>Renoncer au contrat ici</b></a></li>
+        <li><a href="#/infos/authenticite">Authenticité</a></li>
+        <li><a href="#/avis">Laisser un avis</a></li>
+      </ul>
+    </div>
+    <div class="footer__bloc">
+      <h3>La boutique</h3>
+      <p class="footer__txt">Lyon (69)<br>Du lundi au samedi, 10 h – 19 h</p>
+      <ul class="footer__liens">
+        <li><a href="#/infos/mentions">Mentions légales</a></li>
+        <li><a href="#/infos/cgv">CGV</a></li>
+        <li><a href="#/infos/confidentialite">Confidentialité</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bas">
+    <span>Maquette de démonstration. Commerce fictif.</span>
+    <button class="lien-sourd" type="button" id="btnReset">Réinitialiser la démo</button>
+  </div>
+</footer>
+
+<!-- ============ TIROIR PANIER ============ -->
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer__backdrop" data-close></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="Panier">
+    <header class="drawer__head">
+      <h2 class="drawer__title">Panier <span id="drawerCount">0</span></h2>
+      <button class="ico-btn" type="button" data-close aria-label="Fermer le panier">✕</button>
+    </header>
+    <div class="drawer__body" id="drawerBody"></div>
+    <footer class="drawer__foot" id="drawerFoot" hidden>
+      <div class="drawer__line"><span>Sous-total</span><b id="drawerSousTotal">0 €</b></div>
+      <div class="drawer__line"><span>Livraison</span><b id="drawerLivraison">—</b></div>
+      <div class="drawer__total"><span>Total</span><b id="drawerTotal">0 €</b></div>
+      <button class="btn btn--accent btn--block" type="button" id="btnCheckout">Passer commande</button>
+      <p class="drawer__note" id="drawerNote"></p>
+    </footer>
+  </aside>
+</div>
+
+<!-- ============ MODALE FICHE ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="ficheTitre">
+    <button class="modal__close ico-btn" type="button" data-close aria-label="Fermer">✕</button>
+    <div class="modal__grid" id="modalGrid"></div>
+  </div>
+</div>
+
+<!-- ============ RECHERCHE ============ -->
+<div class="modal modal--recherche" id="recherche" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel recherche" role="dialog" aria-modal="true" aria-label="Recherche">
+    <div class="recherche__tete">
+      <input id="rechercheChamp" type="search" placeholder="Marque, modèle, couleur, pointure…" aria-label="Rechercher un article" autocomplete="off" enterkeyhint="search">
+      <button class="ico-btn" type="button" data-close aria-label="Fermer la recherche">✕</button>
+    </div>
+    <p class="recherche__etat" id="rechercheEtat" aria-live="polite"></p>
+    <ul class="recherche__liste" id="rechercheListe"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem;text-align:center">Cette démonstration a besoin de JavaScript.</p></noscript>
+
+<script src="assets/config.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
