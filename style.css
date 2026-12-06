@@ -1050,8 +1050,17 @@ main:focus { outline: none; }
 .footer__liens a { display: inline-block; padding: .25rem 0; text-decoration: underline; text-underline-offset: 3px; }
 .footer__liens a:hover { color: var(--accent); }
 
-.jauge { display: block; height: 4px; margin-bottom: .6rem; border-radius: 4px; background: var(--bordure); overflow: hidden; }
-.jauge i { display: block; height: 100%; background: var(--accent); }
+.jauge {
+  display: block;
+  height: 5px;
+  margin: .1rem 0 .7rem;
+  border-radius: 999px;
+  background: var(--bordure);
+  overflow: hidden;
+}
+.jauge i { display: block; height: 100%; border-radius: 999px; background: var(--accent); }
+.jauge__txt { display: block; font-size: .75rem; line-height: 1.55; color: var(--doux); text-align: center; }
+.jauge__txt + .jauge__txt { margin-top: .15rem; }
 .panier-vide p { margin: 0 0 1.2rem; }
 .qte button:disabled { opacity: .35; cursor: default; }
 .qte .qte__suppr { width: auto; margin-left: .3rem; padding: 0 .5rem; font-size: .7rem; color: var(--doux); }
