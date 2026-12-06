@@ -41,8 +41,8 @@ var BOUTIQUE = {
 
   livraison: {
     frais: 10,
-    gratuiteAPartirDe: 100,
-    minimum: 50
+    gratuiteAPartirDe: 40,
+    minimum: 20
   },
 
   /* Les cinq etapes du suivi, dans l'ordre */
